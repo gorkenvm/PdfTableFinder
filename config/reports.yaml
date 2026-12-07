@@ -1,0 +1,24 @@
+# report id (eval marks) -> PDF path. PDFs live outside Git in climateTask.
+amazon_sustainability_report_2025: C:/dev/climateTask/data/reports/amazon/amazon_sustainability_report_2025.pdf
+apple_environmental_progress_report_2026: C:/dev/climateTask/data/reports/apple/apple_environmental_progress_report_2026.pdf
+cocacola_2024_environmental_update: C:/dev/climateTask/data/reports/cocacola/cocacola_2024_environmental_update.pdf
+exxon_advancing_climate_solutions_2026: C:/dev/climateTask/data/reports/exxon/exxon_advancing_climate_solutions_2026.pdf
+google_environmental_report: C:/dev/climateTask/data/reports/google/google_environmental_report.pdf
+heidelberg_annual_and_sustainability_report_2025: C:/dev/climateTask/data/reports/heidelberg/heidelberg_annual_and_sustainability_report_2025.pdf
+hitachi_esg_data_book_2026: C:/dev/climateTask/data/reports/hitachi/hitachi_esg_data_book_2026.pdf
+holcim_climate_report_2024: C:/dev/climateTask/data/reports/holcim/holcim_climate_report_2024.pdf
+intel_corporate_responsibility_report_2026: C:/dev/climateTask/data/reports/intel/intel_climate_transition_action_plan.pdf
+linde_sustainable_development_report_2025: C:/dev/climateTask/data/reports/linde/linde_sustainable_development_report_2025.pdf
+micron_sustainability_report_2026: C:/dev/climateTask/data/reports/micron/micron-technology-2026-sustainability-report.pdf
+microsoft_environmental_sustainability_report_2026: C:/dev/climateTask/data/reports/microsoft/microsoft_environmental_data_fact_sheet_2026.pdf
+novartis_integrated_report_2024: C:/dev/climateTask/data/reports/novartis/novartis_integrated_report_2024.pdf
+nvidia_sustainability_report_fy2026: C:/dev/climateTask/data/reports/nvidia/nvidia_sustainability_report_fy2026.pdf
+riotinto_2024_climate_scope123_report_addendum: C:/dev/climateTask/data/reports/riotinto/riotinto_2024_climate_scope123_report_addendum.pdf
+samsung_sustainability_report_2026: C:/dev/climateTask/data/reports/samsung/samsung_sustainability_report_2026.pdf
+siemens_sustainability_statement_fy2025: C:/dev/climateTask/data/reports/siemens/siemens_sustainability_statement_fy2025.pdf
+skhynix_sustainability_report_2026: C:/dev/climateTask/data/reports/skhynix/skhynix_sustainability_report_2026.pdf
+toyota_sustainability_data_book_2026: C:/dev/climateTask/data/reports/toyota/toyota_sustainability_data_book_2026.pdf
+tsmc_sustainability_report_2025: C:/dev/climateTask/data/reports/tsmc/tsmc_sustainability_report_2025.pdf
+vale_integrated_report_2024: C:/dev/climateTask/data/reports/vale/vale_integrated_report_2024.pdf
+volvo_group_annual_report_2024: C:/dev/climateTask/data/reports/volvogroup/volvo_group_annual_report_2024.pdf
+wipro_sustainability_report_fy2024_25: C:/dev/climateTask/data/reports/wipro/wipro_sustainability_report_fy2024_25.pdf

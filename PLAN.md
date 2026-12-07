@@ -46,12 +46,12 @@ climateTableFinder/
   tests/
 ```
 
-## Phases (each written by a low-cost subagent, verified by the main agent)
+## Phases (decided by the user + Codex; executed by Claude through low-cost subagents)
 
 | # | Phase | Acceptance | Status |
 |---|---|---|---|
 | 0 | Speed + recall spike on 2 marked PDFs (Holcim, Novartis): Docling default vs layout-only vs layout+OCR, PyMuPDF lines/text | s/page and table recall per option in a short note; detector choice decided with the user | done 2026-12-07 (`spike/phase0.md`, `phase0b.md`, `survey.md`) |
-| 1 | Skeleton: venv, git, CLAUDE.md, `detect` + `annotate` + CLI | one PDF in, annotated PDF + JSON out; tests + ruff clean | in progress |
+| 1 | Skeleton: venv, git, CLAUDE.md, `detect` + `annotate` + CLI | one PDF in, annotated PDF + JSON out; tests + ruff clean | done 2026-12-07 (Holcim: 43 tables, cached Docling; 9 tests, ruff clean) |
 | 2 | `score.py` + baseline on dev set | per-PDF recall / precision / merged / split / missed table | todo |
 | 3 | General fixes for the measured misses (pairing, grid cut, chart vs table, titles) | each fix measured on all dev sets, no regression | todo |
 | 4 | Holdout run once with frozen rules; README | numbers reported as measured | todo |
@@ -81,6 +81,9 @@ a 200-page report in a few minutes on CPU.
 5. Docling layout model variants (heron-101, egret-m/l/x) are measured in phase 3 with
    `scripts/score.py` on all dev sets, not in a separate spike. Survey: `spike/survey.md`.
 6. Licence: PyMuPDF is AGPL-3.0 (or Artifex commercial); fine while the repo is open source.
+7. Workflow: the user and Codex decide; Claude executes through low-cost subagents and
+   verifies. Tasks and reports are files in `handoff/` (`task-NNN.md` -> `report-NNN.md`);
+   cmux messages between the agents are one-line pointers only.
 
 ## Sets
 
