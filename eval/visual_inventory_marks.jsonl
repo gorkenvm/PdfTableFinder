@@ -1,0 +1,411 @@
+{"report": "holcim_climate_report_2024", "page": 1, "tables": [], "note": "cover"}
+{"report": "holcim_climate_report_2024", "page": 2, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 3, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 4, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 5, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 6, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 7, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 8, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 9, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 9, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 10, "tables": [], "note": "timeline infographic"}
+{"report": "holcim_climate_report_2024", "page": 11, "tables": [{"id": "T1", "bbox": [45, 440, 565, 757], "kind": "intensity_only", "note": "SBTi intensities kg CO2 per t plus percent targets, no absolute amount"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 12, "tables": [], "note": "donut chart with legend list"}
+{"report": "holcim_climate_report_2024", "page": 13, "tables": [{"id": "T1", "bbox": [45, 538, 560, 792], "kind": "other_table", "note": "lever names and text, no amounts"}], "note": "pathway chart above, text table below"}
+{"report": "holcim_climate_report_2024", "page": 14, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 15, "tables": [{"id": "T1", "bbox": [45, 688, 560, 792], "kind": "intensity_only", "note": "intensities kg CO2 per t cementitious with targets"}], "note": "isometric figure above"}
+{"report": "holcim_climate_report_2024", "page": 16, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 17, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 18, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 19, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 20, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 41, "tables": [], "note": "no table; photo and text columns"}
+{"report": "holcim_climate_report_2024", "page": 42, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 43, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 44, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 45, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 46, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 47, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 48, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 49, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 50, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 51, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 52, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 53, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 54, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 55, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 56, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 57, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 58, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 59, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 60, "tables": [], "note": "no table; one-column member list and governance diagram, not a table"}
+{"report": "holcim_climate_report_2024", "page": 61, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 62, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 64, "tables": [], "note": "no table"}
+{"report": "holcim_climate_report_2024", "page": 63, "tables": [{"id": "T1", "bbox": [48.0, 100.7, 556.5, 686.5], "kind": "target_pct_only", "note": "LTI design targets: vesting percentages and CO2/freshwater/CDM targets (intensity or amounts of targets, no realized absolute GHG)"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 65, "tables": [], "note": "no table; TCFD timeline graphic"}
+{"report": "holcim_climate_report_2024", "page": 66, "tables": [{"id": "T1", "bbox": [42, 105, 558, 375], "kind": "index", "note": "TCFD alignment cross-reference table"}, {"id": "T2", "bbox": [42, 425, 558, 767], "kind": "index", "note": "TNFD alignment cross-reference table"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 67, "tables": [{"id": "T1", "bbox": [39, 257, 294, 495], "kind": "other_table", "note": "climate risks list, qualitative"}, {"id": "T2", "bbox": [304, 257, 558, 495], "kind": "other_table", "note": "climate opportunities list, qualitative"}, {"id": "T3", "bbox": [39, 523, 294, 763], "kind": "other_table", "note": "nature risks list, qualitative"}, {"id": "T4", "bbox": [304, 523, 558, 763], "kind": "other_table", "note": "nature opportunities list, qualitative"}], "note": "layout grid boxes; unsure whether to count as tables"}
+{"report": "holcim_climate_report_2024", "page": 68, "tables": [{"id": "T1", "bbox": [33, 113, 558, 720], "kind": "other_table", "note": "carbon pricing risk table, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 69, "tables": [{"id": "T1", "bbox": [33, 528, 558, 752], "kind": "other_table", "note": "slow market acceptance risk table, qualitative"}], "note": "donut chart and bullets are not tables"}
+{"report": "holcim_climate_report_2024", "page": 70, "tables": [{"id": "T1", "bbox": [33, 113, 558, 502], "kind": "other_table", "note": "feasibility of technologies risk table, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 71, "tables": [], "note": "no table; green capex category diagram and CHF figures"}
+{"report": "holcim_climate_report_2024", "page": 72, "tables": [{"id": "T1", "bbox": [42, 118, 558, 333], "kind": "other_table", "note": "damaged reputation risk table, qualitative"}, {"id": "T2", "bbox": [42, 568, 558, 790], "kind": "other_table", "note": "damaged assets risk table, qualitative"}], "note": "ECOPact/ECOPlanet block is not a table"}
+{"report": "holcim_climate_report_2024", "page": 73, "tables": [{"id": "T1", "bbox": [42, 369, 552, 678], "kind": "target_pct_only", "note": "physical risk exposure table, percentages of sites exposed, no GHG amounts"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 74, "tables": [{"id": "T1", "bbox": [33, 114, 558, 537], "kind": "other_table", "note": "acute physical risks table, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 75, "tables": [{"id": "T1", "bbox": [33, 118, 558, 312], "kind": "other_table", "note": "chronic physical risks table, qualitative"}, {"id": "T2", "bbox": [33, 354, 558, 491], "kind": "other_table", "note": "nature risks table, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 76, "tables": [{"id": "T1", "bbox": [33, 118, 558, 315], "kind": "other_table", "note": "climate opportunity: circularity, qualitative"}, {"id": "T2", "bbox": [33, 357, 558, 502], "kind": "other_table", "note": "climate opportunity: decarbonized energy, qualitative"}, {"id": "T3", "bbox": [33, 542, 558, 678], "kind": "other_table", "note": "climate opportunity: built environment, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 77, "tables": [{"id": "T1", "bbox": [33, 118, 558, 240], "kind": "other_table", "note": "climate opportunity: low-carbon demand, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 78, "tables": [{"id": "T1", "bbox": [33, 118, 558, 388], "kind": "other_table", "note": "nature risk: policies, qualitative"}, {"id": "T2", "bbox": [33, 431, 558, 566], "kind": "other_table", "note": "nature risk: raw materials, qualitative"}, {"id": "T3", "bbox": [33, 595, 558, 795], "kind": "other_table", "note": "nature risk: production processes, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 79, "tables": [{"id": "T1", "bbox": [33, 118, 558, 287], "kind": "other_table", "note": "nature risk: reputational damage, qualitative"}, {"id": "T2", "bbox": [33, 327, 558, 450], "kind": "other_table", "note": "nature risk: legal claims, qualitative"}], "note": "nature-related impacts text box is not a table"}
+{"report": "holcim_climate_report_2024", "page": 80, "tables": [{"id": "T1", "bbox": [33, 118, 558, 224], "kind": "other_table", "note": "nature opportunity: efficiency, qualitative"}, {"id": "T2", "bbox": [33, 262, 558, 347], "kind": "other_table", "note": "nature opportunity: biodiversity demand, qualitative"}, {"id": "T3", "bbox": [33, 386, 558, 477], "kind": "other_table", "note": "nature opportunity: reputational capital, qualitative"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 73, "tables": [{"id": "T1", "bbox": [48.0, 367.7, 528.6, 657.3], "kind": "target_pct_only", "note": "physical risk exposure table, percentages of sites exposed, no GHG amounts; bbox snapped (re-mark)"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 81, "tables": [], "note": "nav divider, no table"}
+{"report": "holcim_climate_report_2024", "page": 82, "tables": [], "note": "text page"}
+{"report": "holcim_climate_report_2024", "page": 83, "tables": [{"id": "T1", "bbox": [48, 389, 552, 625], "kind": "other_table", "note": "scenario assumptions, no realized emissions"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 84, "tables": [], "note": "impact matrix infographic, not a table"}
+{"report": "holcim_climate_report_2024", "page": 85, "tables": [{"id": "T1", "bbox": [45, 85, 565, 575], "kind": "other_table", "note": "text risk/opportunity table"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 86, "tables": [], "note": "photo divider"}
+{"report": "holcim_climate_report_2024", "page": 87, "tables": [{"id": "T1", "bbox": [48, 210.3, 559.9, 497.0], "kind": "intensity_only", "note": "mixed: CO2 intensities plus targets, percentages, water, dust, NOx, SOx"}, {"id": "T2", "bbox": [48, 112, 511, 188], "kind": "other_table", "note": "unit key"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 88, "tables": [{"id": "T1", "bbox": [34, 126, 552, 347], "kind": "other_table", "note": "energy only"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 89, "tables": [{"id": "T1", "bbox": [48, 120.6, 558.1, 400.5], "kind": "target", "note": ""}, {"id": "T2", "bbox": [48, 426.5, 558.1, 490.4], "kind": "target", "note": ""}, {"id": "T3", "bbox": [48, 511.9, 558.1, 569.0], "kind": "target", "note": ""}, {"id": "T4", "bbox": [48, 590.6, 558.1, 636.4], "kind": "intensity_only", "note": "specific scope 3 kgCO2e/t"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 90, "tables": [{"id": "T1", "bbox": [36.8, 121.9, 546.9, 312.7], "kind": "target", "note": "Absolute Net/Gross Scope 1 and Scope 2 Mt rows, plus intensities and energy"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 1, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "holcim_climate_report_2024", "page": 91, "tables": [], "note": "photo"}
+{"report": "novartis_integrated_report_2024", "page": 2, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "holcim_climate_report_2024", "page": 92, "tables": [], "note": "about text"}
+{"report": "novartis_integrated_report_2024", "page": 3, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "holcim_climate_report_2024", "page": 93, "tables": [], "note": "imprint and photo credits text"}
+{"report": "novartis_integrated_report_2024", "page": 4, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "holcim_climate_report_2024", "page": 94, "tables": [], "note": "back cover"}
+{"report": "novartis_integrated_report_2024", "page": 5, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 6, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 7, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 8, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 9, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 10, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 11, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 12, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 13, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 14, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 15, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 16, "tables": [], "note": "no table (text, photo, infographic or chart)"}
+{"report": "novartis_integrated_report_2024", "page": 17, "tables": [{"id": "T1", "bbox": [42, 110, 792, 548], "kind": "other_table", "note": "stakeholder engagement text table"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 18, "tables": [], "note": "divider"}
+{"report": "novartis_integrated_report_2024", "page": 19, "tables": [{"id": "T1", "bbox": [427, 255, 800, 437], "kind": "other_table", "note": "financial key figures"}, {"id": "T2", "bbox": [427, 452, 800, 499], "kind": "other_table", "note": "share information"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 20, "tables": [], "note": "text"}
+{"report": "novartis_integrated_report_2024", "page": 21, "tables": [], "note": "text"}
+{"report": "novartis_integrated_report_2024", "page": 22, "tables": [{"id": "T1", "bbox": [38, 124, 800, 535], "kind": "other_table", "note": "R&D pipeline"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 23, "tables": [{"id": "T1", "bbox": [38, 110, 800, 470], "kind": "other_table", "note": "continues: R&D pipeline"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 24, "tables": [], "note": "divider"}
+{"report": "novartis_integrated_report_2024", "page": 25, "tables": [], "note": "text"}
+{"report": "novartis_integrated_report_2024", "page": 26, "tables": [], "note": "text and timeline chart"}
+{"report": "novartis_integrated_report_2024", "page": 27, "tables": [{"id": "T1", "bbox": [427.3, 263.6, 799.4, 329.9], "kind": "other_table", "note": "USD investment estimates, not emissions"}, {"id": "T2", "bbox": [427.3, 374.1, 799.4, 419.9], "kind": "other_table", "note": "USD climate risk effects, not emissions"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 28, "tables": [{"id": "T1", "bbox": [42.5, 71.2, 798.7, 218.4], "kind": "target", "note": "Scope 1+2 and total absolute GHG 1000 tCO2e"}, {"id": "T2", "bbox": [427.3, 303.5, 798.1, 434.9], "kind": "target", "note": "energy and GHG table with absolute emissions"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 29, "tables": [{"id": "T1", "bbox": [427.3, 89.2, 771.6, 135.7], "kind": "other_table", "note": "time horizons"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 30, "tables": [{"id": "T1", "bbox": [42.5, 98.2, 413.2, 239.8], "kind": "other_table", "note": "USD and percent physical risk exposure"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 31, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 32, "tables": [{"id": "T1", "bbox": [42.5, 71.6, 798.7, 203.0], "kind": "other_table", "note": "water targets, water m3 not GHG"}, {"id": "T2", "bbox": [42.5, 364.2, 798.7, 456.5], "kind": "other_table", "note": "waste targets, not GHG"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 33, "tables": [{"id": "T1", "bbox": [427.3, 73.6, 798.1, 192.0], "kind": "other_table", "note": "water and waste indicators, no GHG"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 34, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 35, "tables": [{"id": "T1", "bbox": [42.5, 291.9, 798.7, 469.6], "kind": "target_pct_only", "note": "HR percentages and counts"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 36, "tables": [{"id": "T1", "bbox": [427.3, 74.8, 798.1, 329.2], "kind": "other_table", "note": "people indicators"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 37, "tables": [], "note": "text and infographic only"}
+{"report": "novartis_integrated_report_2024", "page": 38, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 39, "tables": [{"id": "T1", "bbox": [427.3, 75.9, 798.1, 142.2], "kind": "other_table", "note": "product recall counts"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 40, "tables": [{"id": "T1", "bbox": [427.3, 72.2, 798.1, 164.5], "kind": "other_table", "note": "patients and approvals counts"}, {"id": "T2", "bbox": [42.5, 493.3, 412.8, 529.8], "kind": "target_pct_only", "note": "access target 100%"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 41, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 42, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 43, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 44, "tables": [{"id": "T1", "bbox": [427.0, 75.2, 797.8, 128.5], "kind": "other_table", "note": "grievance counts"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 45, "tables": [{"id": "T1", "bbox": [42.5, 472.6, 413.3, 499.8], "kind": "other_table", "note": "animals in research count"}, {"id": "T2", "bbox": [427.3, 472.6, 798.1, 538.9], "kind": "other_table", "note": "political engagement USD"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 46, "tables": [{"id": "T1", "bbox": [427.3, 472.5, 798.1, 538.7], "kind": "other_table", "note": "supplier remediation counts"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 47, "tables": [], "note": "cover image"}
+{"report": "novartis_integrated_report_2024", "page": 48, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 49, "tables": [{"id": "T1", "bbox": [426.4, 121.9, 780.8, 539.8], "kind": "other_table", "note": "ESG governance responsibilities, no numbers"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 50, "tables": [{"id": "T1", "bbox": [441.7, 126.8, 778.3, 271.6], "kind": "other_table", "note": "unsure: label and link list in box, could be a text list"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 51, "tables": [], "note": "board photo cards, not a table"}
+{"report": "novartis_integrated_report_2024", "page": 52, "tables": [], "note": "board photo cards, not a table"}
+{"report": "novartis_integrated_report_2024", "page": 53, "tables": [], "note": "risk portfolio list in box, not a table"}
+{"report": "novartis_integrated_report_2024", "page": 54, "tables": [{"id": "T1", "bbox": [42.5, 134.8, 798.6, 439.3], "kind": "other_table", "note": "risk text table, no numbers"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 55, "tables": [{"id": "T1", "bbox": [42.5, 134.8, 799.1, 546.8], "kind": "other_table", "note": "risk text table, continues"}], "note": "continues"}
+{"report": "novartis_integrated_report_2024", "page": 56, "tables": [], "note": "text only"}
+{"report": "novartis_integrated_report_2024", "page": 57, "tables": [{"id": "T1", "bbox": [93.2, 105.8, 412.6, 263.6], "kind": "other_table", "note": "compensation design, percentages as weights only"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 58, "tables": [{"id": "T1", "bbox": [42.5, 92.7, 412.4, 486.9], "kind": "other_table", "note": "CEO incentive outcomes, USD and percent, not GHG"}, {"id": "T2", "bbox": [430.5, 147.3, 794.7, 199.4], "kind": "other_table", "note": "CEO realized compensation CHF"}, {"id": "T3", "bbox": [429.1, 330.7, 796.1, 528.5], "kind": "other_table", "note": "Board fees CHF"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 59, "tables": [{"id": "T1", "bbox": [38, 162, 345, 412], "kind": "index", "note": "appendix table of contents"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 60, "tables": [{"id": "T1", "bbox": [40.0, 184.7, 409.0, 277.1], "kind": "other_table", "note": "access to medicines counts"}, {"id": "T2", "bbox": [40.0, 299.1, 409.0, 566.6], "kind": "other_table", "note": "people indicators left"}, {"id": "T3", "bbox": [427.8, 184.8, 796.8, 355.2], "kind": "other_table", "note": "people by age and contract"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 61, "tables": [{"id": "T1", "bbox": [40.0, 87.5, 409.0, 479.3], "kind": "target", "note": "energy and GHG tCO2e absolute by scope"}, {"id": "T2", "bbox": [427.8, 87.5, 796.8, 375.1], "kind": "other_table", "note": "water and waste"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 62, "tables": [{"id": "T1", "bbox": [40.0, 87.5, 409.0, 205.9], "kind": "other_table", "note": "grievance counts"}, {"id": "T2", "bbox": [40.0, 227.9, 409.0, 255.1], "kind": "other_table", "note": "animals in research"}, {"id": "T3", "bbox": [40.0, 277.2, 409.0, 408.5], "kind": "other_table", "note": "political engagement USD"}, {"id": "T4", "bbox": [40.0, 430.6, 409.0, 496.8], "kind": "other_table", "note": "supply chain counts"}, {"id": "T5", "bbox": [427.8, 87.5, 796.8, 153.8], "kind": "other_table", "note": "recall counts"}, {"id": "T6", "bbox": [427.8, 174.8, 796.8, 405.3], "kind": "other_table", "note": "other data assured, climate USD and percent"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 63, "tables": [{"id": "T1", "bbox": [38, 178, 412, 546], "kind": "index", "note": "Art. 964b disclosure index left"}, {"id": "T2", "bbox": [426, 178, 798, 298], "kind": "index", "note": "Art. 964b disclosure index right"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 64, "tables": [{"id": "T1", "bbox": [38, 222, 412, 417], "kind": "index", "note": "TCFD index left"}, {"id": "T2", "bbox": [426, 222, 798, 442], "kind": "index", "note": "TCFD index right"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 65, "tables": [{"id": "T1", "bbox": [46.5, 191.2, 753.4, 340.1], "kind": "other_table", "note": "physical risk scenario methodology text"}, {"id": "T2", "bbox": [42.5, 366.2, 798.9, 443.9], "kind": "other_table", "note": "chronic risk methodology text"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 66, "tables": [{"id": "T1", "bbox": [42.5, 59.5, 798.6, 231.1], "kind": "other_table", "note": "acute risk methodology text"}, {"id": "T2", "bbox": [46.8, 273.5, 759.7, 344.1], "kind": "other_table", "note": "supply chain risk parameters"}, {"id": "T3", "bbox": [42.5, 356.9, 798.2, 405.6], "kind": "other_table", "note": "physical risk methodology text"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 67, "tables": [{"id": "T1", "bbox": [42.5, 81.9, 795.3, 230.6], "kind": "other_table", "note": "label/value methodology rows with rules, no amounts"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 68, "tables": [{"id": "T1", "bbox": [42.5, 59.5, 794.7, 160.4], "kind": "other_table", "note": "label/value methodology rows, no amounts"}, {"id": "T2", "bbox": [42.5, 196.6, 798.1, 358.4], "kind": "other_table", "note": "label/value methodology rows, no amounts"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 69, "tables": [{"id": "T1", "bbox": [38, 158, 410, 493], "kind": "index", "note": "GRI index left, grid box"}, {"id": "T2", "bbox": [412, 158, 786, 493], "kind": "index", "note": "GRI index right, grid box"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 70, "tables": [{"id": "T1", "bbox": [38, 130, 410, 508], "kind": "index", "note": "GRI index left, grid box"}, {"id": "T2", "bbox": [412, 130, 786, 469], "kind": "index", "note": "GRI index right, grid box"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 71, "tables": [{"id": "T1", "bbox": [38, 130, 410, 543], "kind": "index", "note": "GRI index left, grid box"}, {"id": "T2", "bbox": [412, 130, 786, 524], "kind": "index", "note": "GRI index right, grid box"}], "note": ""}
+{"report": "novartis_integrated_report_2024", "page": 72, "tables": [], "note": "assurance report, text only"}
+{"report": "novartis_integrated_report_2024", "page": 73, "tables": [], "note": "assurance report text and signature"}
+{"report": "novartis_integrated_report_2024", "page": 74, "tables": [], "note": "abbreviations glossary in text columns, no rules; unsure"}
+{"report": "novartis_integrated_report_2024", "page": 75, "tables": [], "note": "photo"}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 1, "tables": [], "note": "cover photo"}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 2, "tables": [{"id": "T1", "bbox": [45, 80, 275, 492], "kind": "index", "note": "contents list with page numbers"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 3, "tables": [], "note": "text"}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 8, "tables": [{"id": "T1", "bbox": [49.6, 94.4, 529.8, 539.7], "kind": "other_table", "note": "Scope 3 factor sources list"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 4, "tables": [{"id": "T1", "bbox": [52.4, 287.6, 516.1, 431.8], "kind": "other_table", "note": "emission factor selection hierarchy, methodology"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 9, "tables": [{"id": "T1", "bbox": [49.6, 100.3, 530.3, 620.1], "kind": "other_table", "note": "Scope 3 category methodology table"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 5, "tables": [], "note": "text"}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 6, "tables": [{"id": "T1", "bbox": [49.6, 127.3, 523.0, 334.1], "kind": "target_pct_only", "note": "scheme coverage percentages only"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 7, "tables": [{"id": "T1", "bbox": [49.6, 130.1, 530.8, 394.7], "kind": "other_table", "note": "Scope 1 factor sources list"}, {"id": "T2", "bbox": [49.6, 463.2, 508.6, 619.7], "kind": "other_table", "note": "Scope 2 factor sources list"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 10, "tables": [{"id": "T1", "bbox": [49.6, 93.0, 512.0, 256.7], "kind": "other_table", "note": "Scope 3 categories 9-10 methodology table; excluded categories are a bullet list"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 11, "tables": [], "note": "flow diagram, no table"}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 12, "tables": [{"id": "T1", "bbox": [49.6, 392.9, 530.9, 753.9], "kind": "target", "note": "iron ore value chain: total Scope 3 Mt CO2e (137.2, 395.9) plus emission factors"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 13, "tables": [], "note": "flow diagram, no table"}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 14, "tables": [{"id": "T1", "bbox": [49.6, 147.7, 529.3, 482.6], "kind": "target", "note": "bauxite/alumina value chain: Mt CO2e totals 119.1, 14.9, 134.0, 0.95 Mt CO2e"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 16, "tables": [{"id": "T1", "bbox": [49.6, 100.7, 542.3, 140.2], "kind": "target", "note": "Scope 3 Cat 1 and 2 spend-based totals in Mt (13.2, 10.7, 10.8, 10.2)"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 15, "tables": [], "note": "text, no table"}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 17, "tables": [{"id": "T1", "bbox": [49.6, 231.0, 542.3, 348.6], "kind": "target", "note": "three side-by-side summary tables (upstream, Scope 1 and 2, downstream), Mt CO2e"}, {"id": "T2", "bbox": [49.6, 408.2, 542.3, 534.6], "kind": "target", "note": "product group breakdown, Mt CO2e"}], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 18, "tables": [], "note": "back cover"}
+{"report": "volvo_group_annual_report_2024", "page": 1, "tables": [], "note": "cover"}
+{"report": "volvo_group_annual_report_2024", "page": 2, "tables": [], "note": "intro text"}
+{"report": "volvo_group_annual_report_2024", "page": 3, "tables": [{"id": "T1", "bbox": [284, 83, 483, 669], "kind": "index", "note": "table of contents"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 4, "tables": [], "note": "overview text and stats"}
+{"report": "volvo_group_annual_report_2024", "page": 5, "tables": [], "note": "photo"}
+{"report": "volvo_group_annual_report_2024", "page": 6, "tables": [], "note": "bar charts only"}
+{"report": "volvo_group_annual_report_2024", "page": 7, "tables": [], "note": "photo"}
+{"report": "volvo_group_annual_report_2024", "page": 8, "tables": [{"id": "T1", "bbox": [73.5, 326.5, 538.5, 563.4], "kind": "other_table", "note": "key ratios: financial, energy, one intensity row, no absolute emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 9, "tables": [{"id": "T1", "bbox": [83.2, 136.3, 532.0, 589.9], "kind": "other_table", "note": "segment net sales and operating income, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 10, "tables": [], "note": "text"}
+{"report": "volvo_group_annual_report_2024", "page": 11, "tables": [], "note": "photo"}
+{"report": "volvo_group_annual_report_2024", "page": 12, "tables": [], "note": "text"}
+{"report": "volvo_group_annual_report_2024", "page": 13, "tables": [], "note": "text"}
+{"report": "volvo_group_annual_report_2024", "page": 14, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 15, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 16, "tables": [], "note": "charts only, no table"}
+{"report": "volvo_group_annual_report_2024", "page": 17, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 18, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 19, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 20, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 21, "tables": [], "note": "charts and infographic, no table"}
+{"report": "volvo_group_annual_report_2024", "page": 22, "tables": [], "note": "charts only, no table"}
+{"report": "volvo_group_annual_report_2024", "page": 23, "tables": [], "note": "charts and infographic, no table"}
+{"report": "volvo_group_annual_report_2024", "page": 24, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 25, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 26, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 27, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 28, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 29, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 30, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 31, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 32, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 33, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 34, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 35, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 36, "tables": [], "note": "no table"}
+{"report": "volvo_group_annual_report_2024", "page": 37, "tables": [{"id": "T1", "bbox": [69.6, 177.4, 535.4, 487.0], "kind": "other_table", "note": "consolidated income statement (financial, no emissions)"}, {"id": "T2", "bbox": [69.6, 535.0, 535.4, 717.0], "kind": "other_table", "note": "other comprehensive income (financial, no emissions)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 38, "tables": [{"id": "T1", "bbox": [69.7, 339.0, 295.0, 485.0], "kind": "other_table", "note": "net sales by operating segment (financial)"}, {"id": "T2", "bbox": [69.7, 516.0, 295.0, 643.0], "kind": "other_table", "note": "net sales by geographical region (financial)"}, {"id": "T3", "bbox": [313.0, 394.0, 535.0, 555.0], "kind": "other_table", "note": "adjusted operating income by segment (financial)"}, {"id": "T4", "bbox": [313.0, 605.0, 535.0, 705.0], "kind": "other_table", "note": "adjusted operating margin (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 39, "tables": [{"id": "T1", "bbox": [69.7, 83.0, 295.0, 347.0], "kind": "other_table", "note": "change in operating income (financial)"}, {"id": "T2", "bbox": [313.0, 85.0, 535.0, 184.0], "kind": "other_table", "note": "expenses by nature (cost, no emissions)"}, {"id": "T3", "bbox": [313.0, 200.0, 535.0, 288.0], "kind": "target_pct_only", "note": "key operating ratios, percentages only"}, {"id": "T4", "bbox": [69.7, 475.0, 295.0, 586.0], "kind": "other_table", "note": "impact of exchange rates on operating income (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 40, "tables": [{"id": "T1", "bbox": [69.7, 179.0, 535.0, 577.0], "kind": "other_table", "note": "consolidated balance sheet assets (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 41, "tables": [{"id": "T1", "bbox": [69.7, 85.0, 535.0, 460.0], "kind": "other_table", "note": "consolidated balance sheet equity and liabilities (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 42, "tables": [{"id": "T1", "bbox": [69.7, 85.0, 535.0, 386.0], "kind": "other_table", "note": "net financial position excl. post-employment (financial)"}, {"id": "T2", "bbox": [69.7, 406.0, 535.0, 497.0], "kind": "other_table", "note": "provisions for post-employment and lease liabilities (financial)"}, {"id": "T3", "bbox": [69.7, 519.0, 535.0, 570.0], "kind": "other_table", "note": "net financial position incl. post-employment (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 43, "tables": [{"id": "T1", "bbox": [69.7, 85.0, 535.0, 346.0], "kind": "other_table", "note": "changes in net financial position (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 44, "tables": [{"id": "T1", "bbox": [69.7, 178.0, 535.0, 722.0], "kind": "other_table", "note": "consolidated cash flow statement (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 45, "tables": [], "note": "text and charts only"}
+{"report": "volvo_group_annual_report_2024", "page": 46, "tables": [{"id": "T1", "bbox": [69.7, 113.0, 535.0, 558.0], "kind": "other_table", "note": "changes in consolidated equity (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 47, "tables": [{"id": "T1", "bbox": [313.0, 438.0, 535.0, 493.0], "kind": "other_table", "note": "credit rating table (not emissions)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 48, "tables": [], "note": "charts and text only"}
+{"report": "volvo_group_annual_report_2024", "page": 49, "tables": [{"id": "T1", "bbox": [69.7, 83.0, 295.0, 346.0], "kind": "other_table", "note": "deliveries, number of trucks (no emissions)"}, {"id": "T2", "bbox": [313.0, 83.0, 535.0, 199.0], "kind": "other_table", "note": "net order intake and deliveries of electric trucks (units)"}], "note": "market share charts are not tables"}
+{"report": "volvo_group_annual_report_2024", "page": 50, "tables": [{"id": "T1", "bbox": [313.0, 217.0, 535.0, 440.0], "kind": "other_table", "note": "net sales and operating income, trucks (financial)"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 51, "tables": [], "note": "advertisement, no table"}
+{"report": "volvo_group_annual_report_2024", "page": 52, "tables": [], "note": "charts and text only"}
+{"report": "volvo_group_annual_report_2024", "page": 53, "tables": [{"id": "T1", "bbox": [313.0, 86.0, 535.0, 298.0], "kind": "other_table", "note": "deliveries of construction machines, units (no emissions)"}, {"id": "T2", "bbox": [313.0, 517.0, 535.0, 713.0], "kind": "other_table", "note": "net sales and operating income, construction equipment (financial)"}], "note": "market development chart is not a table"}
+{"report": "volvo_group_annual_report_2024", "page": 39, "tables": [{"id": "T1", "bbox": [69.7, 83.0, 295.0, 347.0], "kind": "other_table", "note": "change in operating income (financial)"}, {"id": "T2", "bbox": [313.0, 85.0, 535.0, 184.0], "kind": "other_table", "note": "expenses by nature (cost, no emissions)"}, {"id": "T3", "bbox": [317.1, 198.1, 538.4, 288.5], "kind": "target_pct_only", "note": "key operating ratios, percentages only"}, {"id": "T4", "bbox": [69.7, 475.0, 295.0, 586.0], "kind": "other_table", "note": "impact of exchange rates on operating income (financial)"}], "note": "re-marked: T3 box snapped"}
+{"report": "volvo_group_annual_report_2024", "page": 54, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 55, "tables": [{"id": "T1", "bbox": [311, 88, 537, 224], "kind": "other_table", "note": "deliveries"}, {"id": "T2", "bbox": [311, 240, 537, 444], "kind": "other_table", "note": "net sales and operating income"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 56, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 57, "tables": [{"id": "T1", "bbox": [311, 88, 535, 177], "kind": "other_table", "note": "deliveries"}, {"id": "T2", "bbox": [311, 196, 535, 400], "kind": "other_table", "note": "net sales and operating income"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 58, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 59, "tables": [{"id": "T1", "bbox": [68, 88, 295, 233], "kind": "other_table", "note": "key ratios FS"}, {"id": "T2", "bbox": [311, 88, 537, 255], "kind": "other_table", "note": "income statement FS"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 60, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 61, "tables": [{"id": "T1", "bbox": [68, 88, 294, 240], "kind": "other_table", "note": "largest shareholders"}, {"id": "T2", "bbox": [68, 284, 294, 404], "kind": "other_table", "note": "share capital"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 62, "tables": [], "note": "risk diagram, no table"}
+{"report": "volvo_group_annual_report_2024", "page": 63, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 64, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 65, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 66, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 67, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 68, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 69, "tables": [{"id": "T1", "bbox": [111, 252, 351, 652], "kind": "index", "note": "notes contents"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 70, "tables": [{"id": "T1", "bbox": [68, 217, 538, 673], "kind": "other_table", "note": "accounting policies to IFRS"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 71, "tables": [{"id": "T1", "bbox": [311, 262, 538, 419], "kind": "other_table", "note": "exchange rates"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 72, "tables": [{"id": "T1", "bbox": [68, 360, 538, 516], "kind": "other_table", "note": "estimation uncertainty sources"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 73, "tables": [{"id": "T1", "bbox": [311, 446, 538, 645], "kind": "other_table", "note": "acquisitions 3:1"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 74, "tables": [{"id": "T1", "bbox": [311, 88, 538, 410], "kind": "other_table", "note": "divestments 3:2"}, {"id": "T2", "bbox": [311, 454, 538, 630], "kind": "other_table", "note": "assets held for sale 3:3"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 75, "tables": [], "note": "risk category diagram, no table"}
+{"report": "volvo_group_annual_report_2024", "page": 76, "tables": [{"id": "T1", "bbox": [68, 366, 538, 492], "kind": "other_table", "note": "risk net financial position 4:1"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 77, "tables": [{"id": "T1", "bbox": [311, 198, 538, 302], "kind": "other_table", "note": "derivatives 4:2"}, {"id": "T2", "bbox": [311, 290, 538, 387], "kind": "other_table", "note": "sensitivity 4:3"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 78, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 79, "tables": [{"id": "T1", "bbox": [68, 104, 538, 200], "kind": "other_table", "note": "currency review 4:4"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 80, "tables": [{"id": "T1", "bbox": [68, 648, 538, 702], "kind": "other_table", "note": "netting agreements 4:9"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 81, "tables": [], "note": "chart only"}
+{"report": "volvo_group_annual_report_2024", "page": 82, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 83, "tables": [{"id": "T1", "bbox": [68, 116, 538, 228], "kind": "other_table", "note": "joint ventures 5:1"}, {"id": "T2", "bbox": [68, 286, 538, 455], "kind": "other_table", "note": "JV income statements 5:2"}, {"id": "T3", "bbox": [68, 514, 538, 686], "kind": "other_table", "note": "JV balance sheets 5:3"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 84, "tables": [{"id": "T1", "bbox": [68, 116, 538, 170], "kind": "other_table", "note": "associates 5:4"}, {"id": "T2", "bbox": [68, 215, 538, 320], "kind": "other_table", "note": "associates income 5:5"}, {"id": "T3", "bbox": [68, 366, 538, 491], "kind": "other_table", "note": "associates balance 5:6"}, {"id": "T4", "bbox": [68, 535, 296, 730], "kind": "other_table", "note": "income/loss from investments 5:7"}, {"id": "T5", "bbox": [311, 662, 538, 716], "kind": "other_table", "note": "holdings of shares 5:8"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 85, "tables": [{"id": "T1", "bbox": [68, 318, 538, 526], "kind": "other_table", "note": "segment reporting 6:1"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 86, "tables": [{"id": "T1", "bbox": [68, 90, 538, 400], "kind": "other_table", "note": "segment reporting 2023 6:2"}, {"id": "T2", "bbox": [68, 440, 538, 620], "kind": "other_table", "note": "geographical region 6:3"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 87, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 88, "tables": [{"id": "T1", "bbox": [68, 218, 538, 452], "kind": "other_table", "note": "disaggregation of revenue 2024 7:1"}, {"id": "T2", "bbox": [68, 463, 538, 560], "kind": "other_table", "note": "disaggregation of revenue 2023 7:2"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 89, "tables": [{"id": "T1", "bbox": [68, 88, 538, 168], "kind": "other_table", "note": "contract and right of return assets 7:3"}, {"id": "T2", "bbox": [68, 234, 538, 346], "kind": "other_table", "note": "contract and refund liabilities 7:4"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 90, "tables": [{"id": "T1", "bbox": [68, 138, 295, 258], "kind": "other_table", "note": "other operating income 8:1"}, {"id": "T2", "bbox": [311, 350, 538, 558], "kind": "other_table", "note": "other financial income 9:1"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 91, "tables": [{"id": "T1", "bbox": [311, 404, 538, 500], "kind": "other_table", "note": "income tax distribution 10:1"}, {"id": "T2", "bbox": [311, 555, 538, 640], "kind": "other_table", "note": "tax rate reconciliation 10:2"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 92, "tables": [{"id": "T1", "bbox": [68, 88, 295, 532], "kind": "other_table", "note": "deferred taxes 10:3"}, {"id": "T2", "bbox": [311, 252, 538, 338], "kind": "other_table", "note": "tax loss carryforwards 10:4"}, {"id": "T3", "bbox": [311, 419, 538, 486], "kind": "other_table", "note": "changes in deferred taxes 10:5"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 93, "tables": [{"id": "T1", "bbox": [311, 138, 538, 240], "kind": "other_table", "note": "NCI income statement 11:1"}, {"id": "T2", "bbox": [311, 277, 538, 440], "kind": "other_table", "note": "NCI balance sheet 11:2"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 94, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 95, "tables": [{"id": "T1", "bbox": [69, 320, 538, 582], "kind": "other_table", "note": "12:1 intangible assets"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 96, "tables": [{"id": "T1", "bbox": [69, 90, 538, 352], "kind": "other_table", "note": "12:2 intangible assets 2023"}, {"id": "T2", "bbox": [69, 384, 293, 498], "kind": "other_table", "note": "12:3 goodwill per CGU"}, {"id": "T3", "bbox": [312, 384, 538, 456], "kind": "other_table", "note": "12:4 useful life"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 97, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 98, "tables": [{"id": "T1", "bbox": [289, 226, 538, 348], "kind": "other_table", "note": "13:1 useful life"}, {"id": "T2", "bbox": [69, 375, 538, 566], "kind": "other_table", "note": "13:2 tangible assets"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 99, "tables": [{"id": "T1", "bbox": [69, 88, 538, 390], "kind": "other_table", "note": "13:3 tangible assets 2023"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 100, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 101, "tables": [{"id": "T1", "bbox": [69, 236, 293, 308], "kind": "other_table", "note": "14:1 lease income"}, {"id": "T2", "bbox": [69, 486, 293, 654], "kind": "other_table", "note": "14:2 lease maturity"}, {"id": "T3", "bbox": [318, 236, 538, 304], "kind": "other_table", "note": "14:3 lease liabilities"}], "note": "14:4 is a bar chart, not a table"}
+{"report": "volvo_group_annual_report_2024", "page": 102, "tables": [{"id": "T1", "bbox": [69, 88, 538, 424], "kind": "other_table", "note": "14:5 right-of-use assets 2024 and 2023 blocks"}, {"id": "T2", "bbox": [69, 474, 538, 626], "kind": "other_table", "note": "14:6 income statement"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 103, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 104, "tables": [{"id": "T1", "bbox": [69, 88, 293, 178], "kind": "other_table", "note": "15:1"}, {"id": "T2", "bbox": [69, 382, 293, 480], "kind": "other_table", "note": "15:3"}, {"id": "T3", "bbox": [318, 88, 538, 200], "kind": "other_table", "note": "15:4"}, {"id": "T4", "bbox": [318, 236, 538, 476], "kind": "other_table", "note": "15:5"}, {"id": "T5", "bbox": [69, 526, 538, 604], "kind": "other_table", "note": "15:6 gross exposure"}], "note": "15:2 and 15:7 are charts"}
+{"report": "volvo_group_annual_report_2024", "page": 105, "tables": [], "note": "15:7 is a chart"}
+{"report": "volvo_group_annual_report_2024", "page": 106, "tables": [{"id": "T1", "bbox": [69, 462, 293, 538], "kind": "other_table", "note": "16:1"}, {"id": "T2", "bbox": [318, 88, 538, 244], "kind": "other_table", "note": "16:2"}, {"id": "T3", "bbox": [318, 326, 538, 452], "kind": "other_table", "note": "16:3"}, {"id": "T4", "bbox": [69, 614, 538, 690], "kind": "other_table", "note": "16:4"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 107, "tables": [{"id": "T1", "bbox": [318, 229, 538, 294], "kind": "other_table", "note": "17:1"}, {"id": "T2", "bbox": [318, 330, 538, 494], "kind": "other_table", "note": "17:2"}, {"id": "T3", "bbox": [318, 554, 538, 620], "kind": "other_table", "note": "18:1"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 108, "tables": [{"id": "T1", "bbox": [318, 144, 538, 216], "kind": "other_table", "note": "19:1"}, {"id": "T2", "bbox": [318, 232, 538, 420], "kind": "other_table", "note": "19:2"}, {"id": "T3", "bbox": [69, 506, 538, 580], "kind": "other_table", "note": "19:3"}, {"id": "T4", "bbox": [69, 604, 538, 710], "kind": "other_table", "note": "19:4"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 109, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 110, "tables": [{"id": "T1", "bbox": [69, 88, 293, 516], "kind": "other_table", "note": "20:1"}, {"id": "T2", "bbox": [318, 88, 538, 154], "kind": "other_table", "note": "20:2"}, {"id": "T3", "bbox": [318, 176, 538, 306], "kind": "other_table", "note": "20:3"}, {"id": "T4", "bbox": [318, 330, 538, 440], "kind": "other_table", "note": "20:4"}, {"id": "T5", "bbox": [69, 596, 538, 630], "kind": "other_table", "note": "20:5"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 111, "tables": [{"id": "T1", "bbox": [69, 88, 538, 304], "kind": "other_table", "note": "20:6 sensitivity, bar-style table"}, {"id": "T2", "bbox": [69, 326, 538, 728], "kind": "other_table", "note": "20:7 obligations"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 112, "tables": [{"id": "T1", "bbox": [69, 90, 538, 312], "kind": "other_table", "note": "20:8"}, {"id": "T2", "bbox": [69, 428, 538, 580], "kind": "other_table", "note": "20:9"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 113, "tables": [{"id": "T1", "bbox": [318, 308, 538, 450], "kind": "other_table", "note": "20:10"}], "note": "pie charts are not tables"}
+{"report": "volvo_group_annual_report_2024", "page": 114, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 115, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 116, "tables": [{"id": "T1", "bbox": [69, 226, 538, 414], "kind": "other_table", "note": "21:1 provisions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 117, "tables": [{"id": "T1", "bbox": [69, 272, 293, 384], "kind": "other_table", "note": "22:1 bond loans"}, {"id": "T2", "bbox": [69, 486, 293, 620], "kind": "other_table", "note": "22:2 maturity"}, {"id": "T3", "bbox": [318, 272, 538, 384], "kind": "other_table", "note": "22:3 current bond loans"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 118, "tables": [{"id": "T1", "bbox": [69, 102, 293, 236], "kind": "other_table", "note": "22:4"}, {"id": "T2", "bbox": [69, 292, 293, 394], "kind": "other_table", "note": "22:5"}, {"id": "T3", "bbox": [318, 362, 538, 506], "kind": "other_table", "note": "22:6 supplier finance"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 119, "tables": [{"id": "T1", "bbox": [69, 138, 293, 208], "kind": "other_table", "note": "23:1 assets pledged"}, {"id": "T2", "bbox": [69, 564, 293, 656], "kind": "other_table", "note": "24:1 contingent liabilities"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 120, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 121, "tables": [{"id": "T1", "bbox": [318, 182, 538, 258], "kind": "other_table", "note": "25:1 related party sales/purchases"}, {"id": "T2", "bbox": [318, 276, 538, 348], "kind": "other_table", "note": "25:2 related party receivables/payables"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 122, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 123, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 124, "tables": [{"id": "T1", "bbox": [69, 200, 538, 284], "kind": "other_table", "note": "27:1 remuneration to executive board"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 125, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 126, "tables": [{"id": "T1", "bbox": [69, 190, 538, 358], "kind": "other_table", "note": "27:2 employees"}, {"id": "T2", "bbox": [69, 378, 538, 452], "kind": "other_table", "note": "27:3 senior executives"}, {"id": "T3", "bbox": [69, 522, 538, 598], "kind": "other_table", "note": "27:4 wages"}, {"id": "T4", "bbox": [69, 620, 538, 680], "kind": "other_table", "note": "27:5 wages and social costs"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 127, "tables": [{"id": "T1", "bbox": [69, 136, 293, 306], "kind": "other_table", "note": "28:1 auditor fees"}, {"id": "T2", "bbox": [318, 408, 538, 534], "kind": "other_table", "note": "29:1 other non-cash items"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 128, "tables": [{"id": "T1", "bbox": [69, 92, 538, 304], "kind": "other_table", "note": "29:2 changes in loans"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 129, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 130, "tables": [{"id": "T1", "bbox": [69, 124, 538, 452], "kind": "other_table", "note": "30:1 carrying amounts and fair values"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 131, "tables": [{"id": "T1", "bbox": [69, 320, 538, 486], "kind": "other_table", "note": "30:2 derivatives"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 132, "tables": [{"id": "T1", "bbox": [69, 126, 538, 456], "kind": "other_table", "note": "30:3 gains and losses"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 133, "tables": [{"id": "T1", "bbox": [111, 232, 355, 504], "kind": "index", "note": "parent company note list"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 134, "tables": [{"id": "T1", "bbox": [68, 304, 539, 528], "kind": "other_table", "note": "income statement, financial"}, {"id": "T2", "bbox": [68, 544, 539, 606], "kind": "other_table", "note": "other comprehensive income, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 135, "tables": [{"id": "T1", "bbox": [70, 88, 545, 657], "kind": "other_table", "note": "balance sheet, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 136, "tables": [{"id": "T1", "bbox": [68, 88, 539, 500], "kind": "other_table", "note": "cash flow statement, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 137, "tables": [{"id": "T1", "bbox": [68, 88, 545, 381], "kind": "other_table", "note": "changes in equity, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 138, "tables": [{"id": "T1", "bbox": [314, 577, 541, 651], "kind": "other_table", "note": "fees to auditors, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 139, "tables": [{"id": "T1", "bbox": [68, 173, 296, 217], "kind": "other_table", "note": "note 4 other operating income, financial"}, {"id": "T2", "bbox": [68, 314, 296, 637], "kind": "other_table", "note": "note 5 income from group companies, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 140, "tables": [{"id": "T1", "bbox": [68, 175, 296, 229], "kind": "other_table", "note": "note 11:1 income taxes, financial"}, {"id": "T2", "bbox": [314, 175, 541, 327], "kind": "other_table", "note": "note 11:2 tax reconciliation, financial"}, {"id": "T3", "bbox": [314, 360, 541, 400], "kind": "other_table", "note": "note 11:3 deferred tax assets, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 141, "tables": [{"id": "T1", "bbox": [68, 296, 542, 396], "kind": "other_table", "note": "note 12:1 holdings, financial"}, {"id": "T2", "bbox": [68, 441, 542, 538], "kind": "other_table", "note": "note 12:2 JV holdings, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 142, "tables": [{"id": "T1", "bbox": [68, 126, 542, 587], "kind": "other_table", "note": "note 12:3 group holdings, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 143, "tables": [{"id": "T1", "bbox": [68, 153, 296, 189], "kind": "other_table", "note": "note 13:1 receivables, financial"}, {"id": "T2", "bbox": [68, 220, 296, 351], "kind": "other_table", "note": "note 14:1 receivables, financial"}, {"id": "T3", "bbox": [314, 465, 542, 603], "kind": "other_table", "note": "note 16:1 pension obligations, financial"}, {"id": "T4", "bbox": [314, 620, 542, 738], "kind": "other_table", "note": "note 16:2 plan assets, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 144, "tables": [{"id": "T1", "bbox": [70, 101, 296, 180], "kind": "other_table", "note": "note 16:3 pension provisions, financial"}, {"id": "T2", "bbox": [70, 257, 296, 300], "kind": "other_table", "note": "note 16:4 pension costs, financial"}, {"id": "T3", "bbox": [70, 481, 296, 540], "kind": "other_table", "note": "note 17:1 maturity, financial"}, {"id": "T4", "bbox": [71, 623, 295, 724], "kind": "other_table", "note": "note 18:1 other liabilities, financial"}, {"id": "T5", "bbox": [317, 309, 540, 379], "kind": "other_table", "note": "note 20:1 non-cash items, financial"}, {"id": "T6", "bbox": [317, 399, 539, 568], "kind": "other_table", "note": "note 20:2 change in loans, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 145, "tables": [{"id": "T1", "bbox": [111, 212, 352, 453], "kind": "index", "note": "sustainability statements contents"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 146, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 147, "tables": [], "note": "text and diagram only"}
+{"report": "volvo_group_annual_report_2024", "page": 148, "tables": [{"id": "T1", "bbox": [68, 253, 542, 531], "kind": "other_table", "note": "materiality matrix, no amounts"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 149, "tables": [], "note": "text and diagram only"}
+{"report": "volvo_group_annual_report_2024", "page": 150, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 151, "tables": [], "note": "text and scenario box only"}
+{"report": "volvo_group_annual_report_2024", "page": 152, "tables": [{"id": "T1", "bbox": [73, 351, 499, 419], "kind": "target_pct_only", "note": "SBTi targets by segment, no realized amounts"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 153, "tables": [], "note": "diagram and text only"}
+{"report": "volvo_group_annual_report_2024", "page": 154, "tables": [], "note": "donut chart and text only"}
+{"report": "volvo_group_annual_report_2024", "page": 155, "tables": [{"id": "T1", "bbox": [73, 121, 540, 228], "kind": "target", "note": "climate targets; 2024 and base-year Mton CO2 Scope 3.11 and 1+2 realized"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 156, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 157, "tables": [{"id": "T1", "bbox": [68, 232, 296, 457], "kind": "other_table", "note": "energy use, energy only"}, {"id": "T2", "bbox": [68, 503, 296, 567], "kind": "other_table", "note": "energy intensity, energy only"}, {"id": "T3", "bbox": [68, 590, 296, 670], "kind": "other_table", "note": "energy saving initiatives, energy only"}, {"id": "T4", "bbox": [317, 209, 538, 322], "kind": "target", "note": "scope 1 and 2 Kton absolute, plus intensity rows"}, {"id": "T5", "bbox": [317, 342, 538, 377], "kind": "target", "note": "biogenic CO2 Kton, out of scope"}, {"id": "T6", "bbox": [315, 396, 539, 456], "kind": "target", "note": "scope 3.11 Mton absolute, plus intensity row"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 158, "tables": [], "note": "text and donut chart only"}
+{"report": "volvo_group_annual_report_2024", "page": 159, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 160, "tables": [{"id": "T1", "bbox": [68, 180, 542, 310], "kind": "other_table", "note": "zero-emission vehicle unit volumes and percentages, no emission amounts"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 161, "tables": [{"id": "T1", "bbox": [68, 319, 542, 497], "kind": "other_table", "note": "waste tonnes, no GHG"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 162, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 163, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 164, "tables": [{"id": "T1", "bbox": [68, 88, 542, 567], "kind": "other_table", "note": "EU taxonomy turnover KPI, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 165, "tables": [{"id": "T1", "bbox": [68, 88, 542, 567], "kind": "other_table", "note": "EU taxonomy capex KPI, financial"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 166, "tables": [{"id": "T1", "bbox": [68, 88, 542, 562], "kind": "other_table", "note": "EU taxonomy opex KPI, financial"}, {"id": "T2", "bbox": [73, 616, 539, 702], "kind": "other_table", "note": "nuclear and fossil gas yes/no"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 167, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 168, "tables": [{"id": "T1", "bbox": [314, 528, 539, 566], "kind": "other_table", "note": "health and safety metrics, people"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 169, "tables": [{"id": "T1", "bbox": [314, 450, 542, 566], "kind": "other_table", "note": "employees at management level, people"}, {"id": "T2", "bbox": [68, 646, 542, 679], "kind": "other_table", "note": "headcount by age and gender, people"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 170, "tables": [{"id": "T1", "bbox": [314, 212, 541, 352], "kind": "other_table", "note": "collective bargaining coverage, people"}, {"id": "T2", "bbox": [314, 372, 541, 425], "kind": "other_table", "note": "workers representatives coverage, people"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 171, "tables": [{"id": "T1", "bbox": [68, 128, 296, 193], "kind": "other_table", "note": "employees by gender, people"}, {"id": "T2", "bbox": [68, 211, 296, 343], "kind": "other_table", "note": "employees by country, people"}, {"id": "T3", "bbox": [314, 128, 542, 219], "kind": "other_table", "note": "contract type by gender, people"}, {"id": "T4", "bbox": [68, 369, 408, 490], "kind": "other_table", "note": "contract type by region, people"}, {"id": "T5", "bbox": [68, 513, 542, 687], "kind": "other_table", "note": "employee turnover, people"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 172, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 173, "tables": [], "note": "text only"}
+{"report": "volvo_group_annual_report_2024", "page": 174, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 175, "tables": [{"id": "T1", "bbox": [73.5, 330.9, 538.5, 413.0], "kind": "other_table", "note": "supplier SAQ counts and percentages, no emissions"}, {"id": "T2", "bbox": [73.5, 433.1, 538.5, 479.2], "kind": "other_table", "note": "supplier audit counts, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 176, "tables": [{"id": "T1", "bbox": [73.5, 306.7, 538.5, 358.8], "kind": "other_table", "note": "smelter/refiner counts and percentages, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 177, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 178, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 179, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 180, "tables": [{"id": "T1", "bbox": [317.1, 169.7, 536.9, 305.0], "kind": "other_table", "note": "compliance training participant counts, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 181, "tables": [{"id": "T1", "bbox": [317.1, 208.1, 538.4, 345.7], "kind": "other_table", "note": "whistleblower concern counts, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 182, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 183, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 184, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 185, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 186, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 187, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 188, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 189, "tables": [{"id": "T1", "bbox": [317.1, 349.7, 530.1, 463.1], "kind": "other_table", "note": "board remuneration in SEK, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 190, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 191, "tables": [{"id": "T1", "bbox": [73.5, 357.8, 538.4, 550.2], "kind": "other_table", "note": "board meeting attendance counts, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 192, "tables": [{"id": "T1", "bbox": [73.5, 131.7, 536.2, 562.0], "kind": "other_table", "note": "board member bios and holdings; employee-rep cards below are not a table"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 193, "tables": [{"id": "T1", "bbox": [73.5, 131.5, 535.9, 478.6], "kind": "other_table", "note": "board member bios and holdings; deputies cards below are not a table"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 194, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 195, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 196, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 197, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 198, "tables": [{"id": "T1", "bbox": [73.5, 203.7, 535.5, 579.3], "kind": "other_table", "note": "executive board bios and holdings; photo row above excluded"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 199, "tables": [{"id": "T1", "bbox": [73.5, 204.1, 535.4, 507.7], "kind": "other_table", "note": "executive bios and holdings; photo row excluded"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 200, "tables": [{"id": "T1", "bbox": [73.5, 203.7, 525.7, 358.8], "kind": "other_table", "note": "extended management bios and holdings; photo row excluded"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 201, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 202, "tables": [{"id": "T1", "bbox": [73.5, 155.1, 294.8, 295.5], "kind": "other_table", "note": "proposed disposition of retained earnings, SEK, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 203, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 204, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 205, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 206, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 207, "tables": [], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 208, "tables": [{"id": "T1", "bbox": [73.5, 328.0, 538.5, 516.7], "kind": "other_table", "note": "financial key ratios, SEK M, no emissions"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 209, "tables": [{"id": "T1", "bbox": [73.5, 92.1, 538.5, 355.8], "kind": "other_table", "note": "2023 financial key ratios, SEK M"}, {"id": "T2", "bbox": [73.5, 398.5, 538.5, 465.7], "kind": "other_table", "note": "sales growth, SEK M"}, {"id": "T3", "bbox": [73.5, 520.4, 297.7, 551.6], "kind": "other_table", "note": "gross margin, SEK M"}, {"id": "T4", "bbox": [317.1, 553.2, 538.4, 672.9], "kind": "other_table", "note": "EBITDA, SEK M"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 210, "tables": [{"id": "T1", "bbox": [73.5, 113.2, 294.7, 168.4], "kind": "other_table", "note": "return on equity"}, {"id": "T2", "bbox": [73.5, 225.0, 294.7, 268.2], "kind": "other_table", "note": "return on operating capital"}, {"id": "T3", "bbox": [73.5, 336.8, 294.7, 412.3], "kind": "other_table", "note": "return on capital employed"}, {"id": "T4", "bbox": [73.5, 469.9, 298.5, 513.1], "kind": "other_table", "note": "equity ratio"}, {"id": "T5", "bbox": [317.1, 124.2, 538.4, 187.6], "kind": "other_table", "note": "net capitalization of R&D, SEK M"}, {"id": "T6", "bbox": [317.1, 255.2, 538.4, 306.6], "kind": "other_table", "note": "penetration rate, units"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 211, "tables": [{"id": "T1", "bbox": [73.5, 159.6, 540.0, 490.7], "kind": "other_table", "note": "eleven-year consolidated income statement, SEK M, no emissions"}, {"id": "T2", "bbox": [73.5, 510.8, 538.9, 687.4], "kind": "other_table", "note": "eleven-year industrial operations income statement, SEK M"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 212, "tables": [{"id": "T1", "bbox": [73.5, 87.7, 535.7, 366.3], "kind": "other_table", "note": "eleven-year consolidated balance sheet, SEK M"}, {"id": "T2", "bbox": [73.5, 398.4, 538.7, 608.7], "kind": "other_table", "note": "eleven-year industrial operations balance sheet, SEK M"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 213, "tables": [{"id": "T1", "bbox": [73.5, 87.7, 538.7, 394.8], "kind": "other_table", "note": "consolidated cash flow, SEK bn, no emissions"}, {"id": "T2", "bbox": [73.5, 414.9, 538.5, 577.2], "kind": "other_table", "note": "industrial operations cash flow, SEK bn"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 214, "tables": [{"id": "T1", "bbox": [73.5, 87.7, 538.7, 331.0], "kind": "other_table", "note": "key ratios"}, {"id": "T2", "bbox": [73.5, 422.0, 538.5, 528.8], "kind": "other_table", "note": "employees by type"}, {"id": "T3", "bbox": [73.5, 546.0, 538.5, 640.1], "kind": "other_table", "note": "employees by region"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 215, "tables": [{"id": "T1", "bbox": [73.5, 87.7, 539.4, 322.8], "kind": "other_table", "note": "deliveries by vehicle type"}, {"id": "T2", "bbox": [73.5, 342.9, 539.4, 650.7], "kind": "other_table", "note": "deliveries by region"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 216, "tables": [{"id": "T1", "bbox": [73.5, 87.7, 538.7, 121.8], "kind": "other_table", "note": "exports from Sweden"}, {"id": "T2", "bbox": [73.5, 154.7, 538.7, 635.0], "kind": "other_table", "note": "net sales by segment"}, {"id": "T3", "bbox": [73.5, 654.4, 506.8, 698.8], "kind": "other_table", "note": "of which net sales"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 217, "tables": [{"id": "T1", "bbox": [73.5, 87.7, 538.5, 217.8], "kind": "other_table", "note": "operating income"}, {"id": "T2", "bbox": [73.5, 250.6, 538.5, 345.5], "kind": "other_table", "note": "operating margin"}, {"id": "T3", "bbox": [73.5, 365.6, 540.4, 591.7], "kind": "target", "note": "environmental metrics: scope 1 and 2 GHG in 1,000 tons, scope 3 Mton"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 218, "tables": [{"id": "T1", "bbox": [73.5, 107.1, 538.7, 261.2], "kind": "other_table", "note": "data per share"}, {"id": "T2", "bbox": [73.5, 356.0, 539.1, 491.4], "kind": "other_table", "note": "other share data"}, {"id": "T3", "bbox": [73.5, 508.5, 294.8, 668.7], "kind": "other_table", "note": "largest shareholders"}, {"id": "T4", "bbox": [317.1, 508.5, 538.4, 596.7], "kind": "other_table", "note": "distribution of shares"}], "note": ""}
+{"report": "volvo_group_annual_report_2024", "page": 219, "tables": [], "note": "text only; calendar and contacts are text lists"}
+{"report": "volvo_group_annual_report_2024", "page": 220, "tables": [], "note": "back cover image, no table"}
+{"report": "holcim_climate_report_2024", "page": 21, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 22, "tables": [{"id": "T1", "bbox": [295, 597, 525, 723], "kind": "other_table", "note": "investments and JVs ownership: company, country, participation %"}], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 23, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 24, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 25, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 26, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 27, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 28, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 29, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 30, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 31, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 32, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 33, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 34, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 35, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 36, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 37, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 38, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 39, "tables": [], "note": ""}
+{"report": "holcim_climate_report_2024", "page": 40, "tables": [], "note": ""}
+{"report": "riotinto_2024_climate_scope123_report_addendum", "page": 17, "tables": [{"id": "T1", "bbox": [49.6, 231.0, 202.1, 348.6], "kind": "target", "note": "Scope 3 upstream by category, Mt CO2e"}, {"id": "T2", "bbox": [219.7, 231.0, 372.2, 259.7], "kind": "target", "note": "Scope 1 and 2 (market-based), Mt CO2e"}, {"id": "T3", "bbox": [389.8, 231.0, 542.3, 331.2], "kind": "target", "note": "Scope 3 downstream by category, Mt CO2e"}, {"id": "T4", "bbox": [49.6, 423.3, 542.3, 543.6], "kind": "target", "note": "emissions breakdown by product group, Mt CO2e"}], "note": "four side-by-side tables, each its own header"}

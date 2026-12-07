@@ -1,0 +1,85 @@
+# climateTableFinder — plan
+
+Goal: given one PDF, find **every table on every page** and write an **annotated copy** of the PDF
+plus a machine-readable list. Small, fast, no LLM, works on unseen PDFs.
+
+## Lessons from climateTask (C:/dev/climateTask)
+
+1. **Docling's layout model is the best detector, PyMuPDF alone is not enough.** Spike on 238
+   table values: Docling 97% inside a cell, PyMuPDF `find_tables` text 81%, lines 42%. Docling
+   sees the page image, so it also finds tables printed as images.
+2. **Docling was slow because of how it was called, not because of detection.** The default
+   `DocumentConverter()` runs OCR + TableFormer (cell structure), one page per `convert()` call:
+   17.9 s/page on CPU. We only need table boxes, so layout-only (no TableFormer, no OCR) over the
+   whole document in one call should be much faster. Measured in phase 0, not assumed.
+3. **Known box errors** (visual audit, 61 tables: 58 correct, 1 partial, 2 merged): two tables in
+   one box (Google p91), a dropped column (NVIDIA p30), a ruled PyMuPDF grid running over several
+   tables (fixed by cutting at the next heading), tables nobody boxed (Holcim p89 T2/T3), a chart
+   taken for a table (Micron p36). The second detector is useful mainly to catch these.
+4. **Measurement discipline worked:** mark tables blind (boxes hidden) before any comparison,
+   freeze dev/holdout sets, score by IoU (>= 0.7 correct; partial / split / merged / missed /
+   false), measure every rule change on all sets, no report-specific rules.
+5. **Reusable ground truth exists:** `ghg_extract/eval/visual_inventory_marks.jsonl` (411 pages,
+   4 PDFs, all tables with bbox and kind, blind) and `table_audit_marks.jsonl` (542 pages, 14 PDFs).
+   We copy them read-only; PDFs stay in `climateTask/data/`.
+6. **Bloat is the main risk:** climateTask grew to ~3.8k lines (run log 808, review page 633) and
+   most pilots were later deleted. Here: target < ~500 lines of library code, no run-log system,
+   no HTML app; the annotated PDF *is* the review screen.
+7. **Cache:** Docling output cached on disk keyed by PDF SHA-256 + pipeline settings; never rerun.
+
+## Output (per PDF)
+
+- `out/<name>/annotated.pdf` — the original PDF with a rectangle and a label (`T3 · p12 · title`)
+  on each table, colour by detector agreement (both / Docling only / PyMuPDF only). Each table is
+  also a bookmark (PyMuPDF `set_toc`), so the viewer's side panel is a clickable table list.
+- `out/<name>/tables.json` — `[{id, page, bbox, title, found_by}]`.
+
+## Layout
+
+```text
+climateTableFinder/
+  tablefinder/detect.py     Docling layout-only boxes (cached) + PyMuPDF find_tables, paired
+  tablefinder/annotate.py   draw boxes and labels, write tables.json
+  tablefinder/__main__.py   python -m tablefinder report.pdf [--pages 10-40]
+  scripts/score.py          IoU scoring against eval marks
+  eval/                     copied marks (read-only), dev/holdout split
+  tests/
+```
+
+## Phases (each written by a low-cost subagent, verified by the main agent)
+
+| # | Phase | Acceptance | Status |
+|---|---|---|---|
+| 0 | Speed + recall spike on 2 marked PDFs (Holcim, Novartis): Docling default vs layout-only vs layout+OCR, PyMuPDF lines/text | s/page and table recall per option in a short note; detector choice decided with the user | measured (`spike/phase0.md`), decided 2026-12-07; PyMuPDF layout check + method survey running |
+| 1 | Skeleton: venv, git, CLAUDE.md, `detect` + `annotate` + CLI | one PDF in, annotated PDF + JSON out; tests + ruff clean | todo |
+| 2 | `score.py` + baseline on dev set | per-PDF recall / precision / merged / split / missed table | todo |
+| 3 | General fixes for the measured misses (pairing, grid cut, chart vs table, titles) | each fix measured on all dev sets, no regression | todo |
+| 4 | Holdout run once with frozen rules; README | numbers reported as measured | todo |
+
+Targets (to confirm after phase 0): recall >= 95% of marked tables (IoU >= 0.5), precision >= 90%,
+a 200-page report in a few minutes on CPU.
+
+## Decisions (2026-12-07, with the user)
+
+1. Tables of contents, GRI indexes and text laid out in columns count as tables; charts do not.
+   A `kind` label may come later, only if detection scores do not drop.
+2. Output: annotated PDF + `tables.json`; no HTML app.
+3. Own venv `.venv`, same pinned versions as climateTask.
+4. GPU: revisit only if phase 0 speed is not enough (torch is CPU-only today).
+
+## Decisions after phase 0 (2026-12-07, with the user)
+
+1. Detector: Docling layout-only (no OCR, no TableFormer, whole document in one call), measured
+   1.3 s/page, recall@0.5 72% (75/104) on Holcim + Novartis; the default pipeline finds the same
+   tables 5x slower, OCR adds no boxes. Second detector: PyMuPDF `find_tables(strategy="lines")`.
+2. Targets kept: recall >= 95%, precision >= 90%; the gap (merged stacked tables, two-column text
+   tables, unboxed tables, partial boxes) is phase 3 work.
+3. GPU: not now (200 pages ~4-5 min on CPU).
+4. Before phase 1: evaluate PyMuPDF's own layout model (`pymupdf-layout`) as second detector, and
+   survey current open-source table detection methods.
+
+## Sets
+
+- dev: Holcim, Novartis (full, `visual_inventory_marks`) + marked pages of the
+  `table_audit_marks` PDFs, except Rio Tinto and Volvo Group (holdout).
+- holdout: Rio Tinto, Volvo Group (full, `visual_inventory_marks`); run once at phase 4.
