@@ -38,7 +38,7 @@ plus a machine-readable list. Small, fast, no LLM, works on unseen PDFs.
 
 ```text
 climateTableFinder/
-  tablefinder/detect.py     Docling layout-only boxes (cached) + PyMuPDF find_tables, paired
+  tablefinder/detect.py     Docling layout-only boxes (cached) + PyMuPDF find_tables(union), paired
   tablefinder/annotate.py   draw boxes and labels, write tables.json
   tablefinder/__main__.py   python -m tablefinder report.pdf [--pages 10-40]
   scripts/score.py          IoU scoring against eval marks
@@ -50,8 +50,8 @@ climateTableFinder/
 
 | # | Phase | Acceptance | Status |
 |---|---|---|---|
-| 0 | Speed + recall spike on 2 marked PDFs (Holcim, Novartis): Docling default vs layout-only vs layout+OCR, PyMuPDF lines/text | s/page and table recall per option in a short note; detector choice decided with the user | measured (`spike/phase0.md`), decided 2026-12-07; PyMuPDF layout check + method survey running |
-| 1 | Skeleton: venv, git, CLAUDE.md, `detect` + `annotate` + CLI | one PDF in, annotated PDF + JSON out; tests + ruff clean | todo |
+| 0 | Speed + recall spike on 2 marked PDFs (Holcim, Novartis): Docling default vs layout-only vs layout+OCR, PyMuPDF lines/text | s/page and table recall per option in a short note; detector choice decided with the user | done 2026-12-07 (`spike/phase0.md`, `phase0b.md`, `survey.md`) |
+| 1 | Skeleton: venv, git, CLAUDE.md, `detect` + `annotate` + CLI | one PDF in, annotated PDF + JSON out; tests + ruff clean | in progress |
 | 2 | `score.py` + baseline on dev set | per-PDF recall / precision / merged / split / missed table | todo |
 | 3 | General fixes for the measured misses (pairing, grid cut, chart vs table, titles) | each fix measured on all dev sets, no regression | todo |
 | 4 | Holdout run once with frozen rules; README | numbers reported as measured | todo |
@@ -75,8 +75,12 @@ a 200-page report in a few minutes on CPU.
 2. Targets kept: recall >= 95%, precision >= 90%; the gap (merged stacked tables, two-column text
    tables, unboxed tables, partial boxes) is phase 3 work.
 3. GPU: not now (200 pages ~4-5 min on CPU).
-4. Before phase 1: evaluate PyMuPDF's own layout model (`pymupdf-layout`) as second detector, and
-   survey current open-source table detection methods.
+4. Second detector changed after `spike/phase0b.md`: PyMuPDF
+   `find_tables(strategy="lines", union=True)` with `import pymupdf.layout` (layout model ships in
+   PyMuPDF 2.1, no new dependency). Recall@0.5: Docling 76, PyMuPDF union 80, both 89 of 104.
+5. Docling layout model variants (heron-101, egret-m/l/x) are measured in phase 3 with
+   `scripts/score.py` on all dev sets, not in a separate spike. Survey: `spike/survey.md`.
+6. Licence: PyMuPDF is AGPL-3.0 (or Artifex commercial); fine while the repo is open source.
 
 ## Sets
 
