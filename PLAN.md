@@ -52,9 +52,9 @@ climateTableFinder/
 |---|---|---|---|
 | 0 | Speed + recall spike on 2 marked PDFs (Holcim, Novartis): Docling default vs layout-only vs layout+OCR, PyMuPDF lines/text | s/page and table recall per option in a short note; detector choice decided with the user | done 2026-12-07 (`spike/phase0.md`, `phase0b.md`, `survey.md`) |
 | 1 | Skeleton: venv, git, CLAUDE.md, `detect` + `annotate` + CLI | one PDF in, annotated PDF + JSON out; tests + ruff clean | done 2026-12-07 (Holcim: 43 tables, cached Docling; 9 tests, ruff clean) |
-| 2 | `score.py` + baseline on dev set | per-PDF recall / precision / merged / split / missed table | todo |
-| 3 | General fixes for the measured misses (pairing, grid cut, chart vs table, titles) | each fix measured on all dev sets, no regression | todo |
-| 4 | Holdout run once with frozen rules; README | numbers reported as measured | todo |
+| 2 | `score.py` + baseline on dev set | per-PDF baseline and evidence-based recommendation for phase 3 | done (handoff/report-001.md); visual recall 78.6%, precision 69.8%; audit recall 96.4%, Intel/Microsoft unscored (PDF mismatch) |
+| 3 | General fixes for measured errors on dev | each fix measured on all dev sets, no regression | done. Accepted the stacked-table split (002) and the filter for redundant enclosing PyMuPDF boxes (005). Kept heron as default after timing (003, 005). Rejected the column veto (004) and borderless alignment proposals (005). |
+| 4 | Holdout run once with frozen rules and README | numbers reported as measured | done 2026-12-09 (handoff/report-007.md). Frozen hybrid 46021d1cf97c found 228/242 tables with 33 false positives. Recall 94.2% and precision 87.4% fell short of the targets. |
 
 Targets (to confirm after phase 0): recall >= 95% of marked tables (IoU >= 0.5), precision >= 90%,
 a 200-page report in a few minutes on CPU.
@@ -84,6 +84,18 @@ a 200-page report in a few minutes on CPU.
 7. Workflow: the user and Codex decide; Claude executes through low-cost subagents and
    verifies. Tasks and reports are files in `handoff/` (`task-NNN.md` -> `report-NNN.md`);
    cmux messages between the agents are one-line pointers only.
+
+## Overnight execution (2026-12-09)
+
+The user delegated in-scope decisions through release. Tasks 005–007 are complete.
+
+- Dev (report-005): matching Intel and Microsoft inputs restored, 21 PDFs scored. The enclosing-box filter removed five visual false positives without losing a true positive on any PDF. Final visual precision 70.7%, recall 84.5%. Audit recall 95.1% (136/143).
+- Release (report-006): hybrid is the default. Docling-only and PyMuPDF-only run through the CLI and library. All three modes passed output checks. The release uses heron revision 8f39ad3c and default CPU threads.
+- Holdout (report-007): the frozen release scored both reports once, with no exclusions. Rio Tinto found 15/15 with no false positives. Volvo found 213/227 with 33 false positives. Across both, 202/242 met the stricter IoU 0.7 threshold. Cold scoring took 424 s for 238 pages, including 385 s for Volvo's 220 pages.
+- Release checks: CLI predictions matched the scored boxes on both reports. Annotated PDFs opened, bookmarks matched the detection counts, 56 tests passed and ruff was clean. README records commands, mode tradeoffs and measured limitations.
+- Remaining quality gaps include extra detections, partial boxes, over-splitting and borderless text tables. Further tuning requires a new dev cycle and an independent holdout for a fresh final evaluation.
+
+The user accepted the measured quality for this release. The verified single-detector modes meet the remaining feature request. The user requested publication of this release to https://github.com/gorkenvm/PdfTableFinder and https://github.com/climate-accountability-api/PdfTableFinder (task 008); both default branches carry the same release commit.
 
 ## Sets
 

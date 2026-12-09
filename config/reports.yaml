@@ -7,10 +7,12 @@ google_environmental_report: C:/dev/climateTask/data/reports/google/google_envir
 heidelberg_annual_and_sustainability_report_2025: C:/dev/climateTask/data/reports/heidelberg/heidelberg_annual_and_sustainability_report_2025.pdf
 hitachi_esg_data_book_2026: C:/dev/climateTask/data/reports/hitachi/hitachi_esg_data_book_2026.pdf
 holcim_climate_report_2024: C:/dev/climateTask/data/reports/holcim/holcim_climate_report_2024.pdf
-intel_corporate_responsibility_report_2026: C:/dev/climateTask/data/reports/intel/intel_climate_transition_action_plan.pdf
+# outside climateTask: verified by mark text (table_audit blind rows match the PDF, 64 pages)
+intel_corporate_responsibility_report_2026: C:/dev/climateSmallTasks/data/raw/intel/intel_corporate_responsibility_report_2026.pdf
 linde_sustainable_development_report_2025: C:/dev/climateTask/data/reports/linde/linde_sustainable_development_report_2025.pdf
 micron_sustainability_report_2026: C:/dev/climateTask/data/reports/micron/micron-technology-2026-sustainability-report.pdf
-microsoft_environmental_sustainability_report_2026: C:/dev/climateTask/data/reports/microsoft/microsoft_environmental_data_fact_sheet_2026.pdf
+# outside climateTask: verified by mark text (table_audit blind rows match the PDF, 66 pages)
+microsoft_environmental_sustainability_report_2026: C:/dev/climateSmallTasks/data/raw/microsoft/microsoft_environmental_sustainability_report_2026.pdf
 novartis_integrated_report_2024: C:/dev/climateTask/data/reports/novartis/novartis_integrated_report_2024.pdf
 nvidia_sustainability_report_fy2026: C:/dev/climateTask/data/reports/nvidia/nvidia_sustainability_report_fy2026.pdf
 riotinto_2024_climate_scope123_report_addendum: C:/dev/climateTask/data/reports/riotinto/riotinto_2024_climate_scope123_report_addendum.pdf

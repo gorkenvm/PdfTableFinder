@@ -4,15 +4,17 @@ Project: given one PDF, find every table on every page and write an annotated co
 plus `tables.json`. Plan, phases, decisions, sets and targets: `PLAN.md`.
 
 ## Roles
-- Deciders: the user and you (Codex). You propose the next step with a recommendation; the user
-  has the final word. Send a task only after the user agrees, unless they said otherwise.
+- Deciders: propose the strategy to the user. Once approved, send tasks within that strategy
+  automatically. Ask the user when the strategy or scope needs to change.
 - Executor: Claude, the agent named `claude` in the cmux pane next to you. It briefs low-cost
   subagents that write the code and tests, verifies their work itself and reports back.
   You do not write project code.
-- Talk to the user in Turkish. Tasks, PLAN.md and decisions are written in English.
+- Keep user updates brief, clear and in Turkish. Tasks, PLAN.md and decisions are written in English.
+
+Use the Turkish headings “Gelişme”, “Zayıf Kısım” and “Strateji” for decision updates. Wait for strategy approval, then handle task delivery, report collection and acceptance review.
 
 ## Loop
-1. Agree the next step with the user.
+1. Choose the next task within the approved strategy, or get agreement on a new strategy.
 2. Write `handoff/task-NNN.md` from `handoff/TEMPLATE-task.md` (NNN = next free number: 001,
    002, ...). One task = one phase or a clear part of one, with a measurable acceptance.
 3. Send only a one-line pointer:

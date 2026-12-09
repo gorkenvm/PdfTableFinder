@@ -1,0 +1,28 @@
+# Disputed eval marks: pages the canonical marks list no table for, where the page does show one.
+# eval/ stays untouched; scripts/score.py --disputes PATH leaves detections that lie >= 50% inside
+# a region out of FP and precision. Regions are [x0, y0, x1, y1] in PDF points, top-left origin.
+- report: novartis_integrated_report_2024
+  page: 2
+  what: contents page, three TOC column tables (section title / page number)
+  regions: [[42, 147, 252, 454], [294, 172, 517, 414], [547, 221, 757, 474]]
+  evidence: Claude visual check 2026-12-09 vs PLAN decision 1
+- report: novartis_integrated_report_2024
+  page: 6
+  what: section TOC list with page numbers
+  regions: [[45, 234, 345, 323]]
+  evidence: Claude visual check 2026-12-09 vs PLAN decision 1
+- report: novartis_integrated_report_2024
+  page: 18
+  what: section TOC list with page numbers
+  regions: [[47, 241, 347, 329]]
+  evidence: Claude visual check 2026-12-09 vs PLAN decision 1
+- report: novartis_integrated_report_2024
+  page: 24
+  what: section TOC list with page numbers
+  regions: [[47, 210, 347, 514]]
+  evidence: Claude visual check 2026-12-09 vs PLAN decision 1
+- report: novartis_integrated_report_2024
+  page: 74
+  what: two-column abbreviations glossary (abbreviation / meaning); the prose block on the page is not disputed
+  regions: [[41, 81, 415, 559]]
+  evidence: Claude visual check 2026-12-09 vs PLAN decision 1
